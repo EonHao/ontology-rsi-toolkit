@@ -43,13 +43,4 @@ import type { Plugin } from "@prismshadow/penguin-core/plugin";
 })
 export class OntologyRsiToolkitPlugin {}
 
-const plugin: Plugin = { modules: [OntologyRsiToolkitPlugin] };
-export default plugin;
-
-/**
- * The plugin index reads this named export statically to check the entry contract; the
- * harness's own loader uses the default export above.
- */
-export function activate(): Plugin {
-  return plugin;
-}
+export default { modules: [OntologyRsiToolkitPlugin] } satisfies Plugin;
